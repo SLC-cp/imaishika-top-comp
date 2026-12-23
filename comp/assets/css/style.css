@@ -510,8 +510,6 @@ li:nth-child(-n+3) > .concern .concern__title { font-size: clamp(23px, 2cqw, 31p
   .philosophy { --corner: 40px; padding: 40px 16px; }
   .philosophy__foot { flex-direction: column; }
   .philosophy__text { gap: .5em; font-size: 17px; line-height: 1.7; letter-spacing: 0; }
-  .philosophy__text p:last-child { text-align: left; }
-  .philosophy__text p:last-child > span { display: inline; }
   .philosophy .btn { width: 100%; max-width: 340px; }
 }
 
