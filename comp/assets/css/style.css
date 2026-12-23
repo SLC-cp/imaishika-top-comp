@@ -343,8 +343,11 @@ li:nth-child(-n+3) > .concern .concern__title { font-size: clamp(23px, 2cqw, 31p
 .first__list p { margin-top: 8px; font-size: clamp(16px, 1.18cqw, 18px); line-height: 1.8; word-break: auto-phrase; text-wrap: pretty; }
 .first__sub { margin-top: 52px; font: 500 clamp(21px, 1.8cqw, 27px)/1.5 var(--mincho); letter-spacing: .06em; }
 .first__list--faq { margin-top: 22px; }
-.first .btn { margin-top: 48px; background: var(--white); color: var(--navy); }
+.first__btns { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px 20px; margin-top: 44px; }
+.first .btn { background: var(--white); color: var(--navy); }
 .first .btn:hover { background: #e4e8ee; }
+.first .btn--faq { background: #5a6b89; color: var(--white); }
+.first .btn--faq:hover { background: #687a9a; }
 
 .access { padding: clamp(72px, 7cqw, 112px) clamp(16px, 2.6cqw, 40px); text-align: center; }
 .access .section-title { margin-inline: auto; }
