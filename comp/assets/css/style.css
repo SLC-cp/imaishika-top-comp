@@ -532,6 +532,27 @@ li:nth-child(-n+3) > .concern .concern__title { font-size: clamp(23px, 2cqw, 31p
   .philosophy__foot { flex-direction: column; }
   .philosophy__text { gap: .5em; font-size: 17px; line-height: 1.7; letter-spacing: 0; }
   .philosophy .btn { width: 100%; max-width: 340px; }
+
+  
+  .philosophy__text, .feature__title, .feature__text, .feature__zoom figcaption, .concern__list,
+  .vice__text, .vice__data, .vice__study, .vice__seminar li, .root__text, .root__facts, .treats, .note-box,
+  .aesthetic__lead, .price__lead, .price__list, .first__list h3, .access__route {
+    letter-spacing: 0; font-feature-settings: "palt";
+  }
+  .philosophy__text p, .feature__text > p, .vice__text p, .root__text p, .treats p, .aesthetic__lead, .price__lead, .price__list dd, .access__route dd { text-wrap: pretty; }
+  .feature__text, .vice__text, .root__text, .treats p, .note-box, .aesthetic__lead, .price__lead, .price__list dd, .access__route { font-size: clamp(15px, 3.9cqw, 17px); }
+  .feature__points li, .vice__seminar li, .vice__data dd { word-break: auto-phrase; }
+  .feature__panel { width: 100%; padding-inline: 16px; }
+  .feature__title { font-size: clamp(16px, 4.6cqw, 20px); }
+  .feature__title em { font-size: 1.2em; }
+  .feature__zoom figcaption { font-size: 12px; white-space: nowrap; }
+  .concern { grid-template-columns: 96px minmax(0, 1fr); gap: 12px; }
+  .concern__list { font-size: clamp(13px, 3.75cqw, 16px); }
+  .vice__data, .vice__study { padding-inline: 16px; }
+  .vice__seminar summary, .vice__seminar ul, .vice__seminar > p { padding-inline: 16px; }
+  .note-box { padding-inline: 16px; }
+  .note-box b { font-size: clamp(15px, 4.3cqw, 20px); }
+  .first__list h3 { font-size: clamp(15px, 4.4cqw, 19px); }
 }
 
 @container page (max-width: 359px) {
