@@ -122,10 +122,10 @@ a { color: inherit; text-decoration: none; }
 }
 .btn:hover, .hero__links a:hover, .gnav .gnav__first:hover { background: #52627f; }
 .hero__links a { display: flex; }
-.gnav .gnav__first { background: var(--sky); color: var(--navy-deep); }
-.hero__links a { background: rgb(200 217 230 / .65); color: var(--navy-deep); } 
-.gnav .gnav__first:hover { background: #dce7f0; }
-.hero__links a:hover { background: var(--sky); color: var(--navy-deep); }
+.gnav .gnav__first { background: var(--white); color: var(--navy-deep); }
+.hero__links a { background: rgb(255 255 255 / .65); color: var(--navy-deep); } 
+.gnav .gnav__first:hover { background: #e4e8ee; }
+.hero__links a:hover { background: var(--white); color: var(--navy-deep); }
 .btn:hover::after, .hero__links a:hover::after, .gnav .gnav__first:hover::after { translate: 4px 0; }
 
 .philosophy {
