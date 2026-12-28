@@ -46,6 +46,9 @@ function fit() {
   const css = getComputedStyle(stage.parentElement);
   const avail = stage.parentElement.clientWidth - parseFloat(css.paddingLeft) - parseFloat(css.paddingRight);
   scale = Math.min(1, avail / view.w);
+  // PCは、最初の画面が今見ている画面に収まる高さにする
+  const pageH = view.w === 1440 ? Math.max(560, Math.min(view.h, Math.floor((innerHeight - stage.getBoundingClientRect().top - scrollY) / scale))) : view.h;
+  if (frame.contentDocument) frame.contentDocument.documentElement.style.setProperty('--page-h', pageH + 'px');
   stage.style.width = view.w * scale + 'px';
   stage.style.height = height * scale + 'px';
   frame.style.cssText = `width:${view.w}px;height:${height}px;transform:scale(${scale})`;
@@ -62,7 +65,7 @@ function show() {
   f.setAttribute('scrolling', 'no');
   f.addEventListener('load', () => {
     const doc = f.contentDocument;
-    doc.documentElement.style.setProperty('--page-h', view.h + 'px');
+    fit();
     const measure = () => { if (f !== frame) return; const h = Math.ceil(doc.body.getBoundingClientRect().height); if (h && h !== height) { height = h; fit(); } };
     new f.contentWindow.ResizeObserver(measure).observe(doc.body);
     measure();
@@ -78,7 +81,7 @@ function show() {
       if (to) scrollTo({ top: stage.getBoundingClientRect().top + scrollY + to.getBoundingClientRect().top * scale - bar.offsetHeight, behavior: 'smooth' });
     });
   });
-  f.src = 'comp/?v=my6sm0wq';
+  f.src = 'comp/?v=my6sttsa';
   stage.replaceChildren(f);
   fit();
 }
