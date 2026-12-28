@@ -86,7 +86,7 @@ a { color: inherit; text-decoration: none; }
     linear-gradient(rgb(var(--navy-rgb) / .9) 0, rgb(var(--navy-rgb) / .78) 130px, rgb(var(--navy-rgb) / 0) 270px),
     linear-gradient(to top, rgb(var(--navy-rgb) / .88) 0, rgb(var(--navy-rgb) / .8) 290px, rgb(var(--navy-rgb) / .5) 370px, rgb(var(--navy-rgb) / 0) 500px);
 }
-.hero__body { width: 100%; padding: 0 var(--gutter) clamp(40px, calc(var(--page-h, 100svh) * .075), 72px); }
+.hero__body { width: 100%; text-align: center; padding: 0 var(--gutter) clamp(40px, calc(var(--page-h, 100svh) * .075), 72px); }
 .hero__en { font: 600 14px/1.4 var(--latin); letter-spacing: .14em; }
 .hero__title {
   margin-top: 14px;
